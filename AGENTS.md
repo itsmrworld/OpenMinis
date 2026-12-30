@@ -133,3 +133,4 @@ Store bundle: `./gradlew :app:bundleStoreRelease`. Details: `BUILDING.md`.
 | Date | Agent | Change |
 |---|---|---|
 | 2026-12-30 | Claude | Added this file after scanning the repo at `91901db`. |
+| 2026-12-30 | Claude | Added `.github/workflows/android-test-build.yml`: debug APK and unit tests on GitHub Actions. |
